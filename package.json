@@ -1,0 +1,40 @@
+{
+  "name": "ember-dusk",
+  "displayName": "Ember Dusk",
+  "description": "A warm, borderless mid-dark theme. Coral, sand and sage on charcoal — state shown by fill and dimming instead of lines.",
+  "version": "1.0.0",
+  "publisher": "Kamil Wdowicz",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "warm",
+    "borderless",
+    "minimal",
+    "coral"
+  ],
+  "galleryBanner": {
+    "color": "#262320",
+    "theme": "dark"
+  },
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kwdowicz/ember-dusk"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Ember Dusk",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ember-dusk-color-theme.json"
+      }
+    ]
+  }
+}
