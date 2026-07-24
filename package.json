@@ -3,7 +3,7 @@
   "displayName": "Ember Dusk",
   "description": "A warm, borderless mid-dark theme. Coral, sand and sage on charcoal — state shown by fill and dimming instead of lines.",
   "version": "1.0.0",
-  "publisher": "Kamil Wdowicz",
+  "publisher": "KamilWdowicz",
   "license": "MIT",
   "engines": {
     "vscode": "^1.70.0"
